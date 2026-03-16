@@ -1,0 +1,49 @@
+
+
+الحمد لله
+اشتغل
+
+
+win112
+wsl2
+aytto@m:~$ python3
+Python 3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+
+
+aytto@m:~$ openclaw -v
+OpenClaw 2026.3.13 (61d171a)
+aytto@m:~$
+
+\\wsl.localhost\Ubuntu-24.04\home\aytto\.openclaw
+
+https://docs.openclaw.ai/providers/ollama
+
+https://github.com/openclaw/openclaw
+
+https://www.youtube.com/watch?v=HcSiLRP7qyI
+
+
+
+curl -fsSL https://openclaw.ai/install.sh | bash
+
+احتار اولاما والباقى نو
+
+ollama run qwen3.5:2b
+openclaw models set ollama/qwen3.5:2b
+openclaw gateway restart --force
+
+
+openclaw tui
+openclaw dashboard
+
+
+
+
+
+
+
+
+
+

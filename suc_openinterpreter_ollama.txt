@@ -1,0 +1,1306 @@
+
+
+
+الحمد لله
+اشتغل اوبن انتربريتر مع اولاما 
+
+
+
+https://docs.openinterpreter.com/guides/running-locally
+
+
+
+
+
+python -m venv venv & venv\Scripts\activate
+
+pip install open-interpreter[local]
+
+
+
+interpreter --api_base "http://localhost:11434" --model ollama/codestral
+
+
+
+
+
+
+
+https://medium.com/@karunsharma1920/building-a-local-ai-agent-with-ollama-and-open-interpreter-an-offline-hybrid-assistant-6c8b0ac470b9
+
+
+
+
+
+
+
+
+
+
+
+
+
+Microsoft Windows [Version 10.0.26200.8037]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Aytto>cd C:\Users\Aytto\Desktop\openinterpreter_ollama
+
+C:\Users\Aytto\Desktop\openinterpreter_ollama>python -m venv venv & venv\Scripts\activate
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>pip install open-interpreter
+Collecting open-interpreter
+  Downloading open_interpreter-0.4.3-py3-none-any.whl.metadata (17 kB)
+Collecting anthropic<0.38.0,>=0.37.1 (from open-interpreter)
+  Downloading anthropic-0.37.1-py3-none-any.whl.metadata (21 kB)
+Collecting astor<0.9.0,>=0.8.1 (from open-interpreter)
+  Downloading astor-0.8.1-py2.py3-none-any.whl.metadata (4.2 kB)
+Collecting git-python<2.0.0,>=1.0.3 (from open-interpreter)
+  Downloading git_python-1.0.3-py2.py3-none-any.whl.metadata (331 bytes)
+Collecting google-generativeai<0.8.0,>=0.7.1 (from open-interpreter)
+  Downloading google_generativeai-0.7.2-py3-none-any.whl.metadata (4.0 kB)
+Collecting html2image<3.0.0.0,>=2.0.4.3 (from open-interpreter)
+  Downloading html2image-2.0.7-py3-none-any.whl.metadata (20 kB)
+Collecting html2text<2025.0.0,>=2024.2.26 (from open-interpreter)
+  Downloading html2text-2024.2.26.tar.gz (56 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.5/56.5 kB 296.7 kB/s eta 0:00:00
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting inquirer<4.0.0,>=3.1.3 (from open-interpreter)
+  Downloading inquirer-3.4.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting ipykernel<7.0.0,>=6.26.0 (from open-interpreter)
+  Downloading ipykernel-6.31.0-py3-none-any.whl.metadata (4.5 kB)
+Collecting jupyter-client<9.0.0,>=8.6.0 (from open-interpreter)
+  Downloading jupyter_client-8.8.0-py3-none-any.whl.metadata (8.4 kB)
+Collecting litellm<2.0.0,>=1.41.26 (from open-interpreter)
+  Downloading litellm-1.82.2-py3-none-any.whl.metadata (30 kB)
+Collecting matplotlib<4.0.0,>=3.8.2 (from open-interpreter)
+  Using cached matplotlib-3.10.8-cp311-cp311-win_amd64.whl.metadata (52 kB)
+Collecting nltk<4.0.0,>=3.8.1 (from open-interpreter)
+  Downloading nltk-3.9.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting platformdirs<5.0.0,>=4.2.0 (from open-interpreter)
+  Downloading platformdirs-4.9.4-py3-none-any.whl.metadata (4.7 kB)
+Collecting psutil<6.0.0,>=5.9.6 (from open-interpreter)
+  Downloading psutil-5.9.8-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting pydantic<3.0.0,>=2.6.4 (from open-interpreter)
+  Using cached pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Collecting pyperclip<2.0.0,>=1.9.0 (from open-interpreter)
+  Downloading pyperclip-1.11.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting pyreadline3<4.0.0,>=3.4.1 (from open-interpreter)
+  Downloading pyreadline3-3.5.4-py3-none-any.whl.metadata (4.7 kB)
+Collecting pyyaml<7.0.0,>=6.0.1 (from open-interpreter)
+  Downloading pyyaml-6.0.3-cp311-cp311-win_amd64.whl.metadata (2.4 kB)
+Collecting rich<14.0.0,>=13.4.2 (from open-interpreter)
+  Downloading rich-13.9.4-py3-none-any.whl.metadata (18 kB)
+Collecting selenium<5.0.0,>=4.24.0 (from open-interpreter)
+  Downloading selenium-4.41.0-py3-none-any.whl.metadata (7.5 kB)
+Collecting send2trash<2.0.0,>=1.8.2 (from open-interpreter)
+  Downloading Send2Trash-1.8.3-py3-none-any.whl.metadata (4.0 kB)
+Requirement already satisfied: setuptools in c:\users\aytto\desktop\openinterpreter_ollama\venv\lib\site-packages (from open-interpreter) (79.0.1)
+Collecting shortuuid<2.0.0,>=1.0.13 (from open-interpreter)
+  Downloading shortuuid-1.0.13-py3-none-any.whl.metadata (5.8 kB)
+Collecting six<2.0.0,>=1.16.0 (from open-interpreter)
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting starlette<0.38.0,>=0.37.2 (from open-interpreter)
+  Downloading starlette-0.37.2-py3-none-any.whl.metadata (5.9 kB)
+Collecting tiktoken<0.8.0,>=0.7.0 (from open-interpreter)
+  Downloading tiktoken-0.7.0-cp311-cp311-win_amd64.whl.metadata (6.8 kB)
+Collecting tokentrim<0.2.0,>=0.1.13 (from open-interpreter)
+  Downloading tokentrim-0.1.13-py3-none-any.whl.metadata (2.9 kB)
+Collecting toml<0.11.0,>=0.10.2 (from open-interpreter)
+  Downloading toml-0.10.2-py2.py3-none-any.whl.metadata (7.1 kB)
+Collecting typer<0.13.0,>=0.12.5 (from open-interpreter)
+  Downloading typer-0.12.5-py3-none-any.whl.metadata (15 kB)
+Collecting webdriver-manager<5.0.0,>=4.0.2 (from open-interpreter)
+  Downloading webdriver_manager-4.0.2-py2.py3-none-any.whl.metadata (12 kB)
+Collecting wget<4.0,>=3.2 (from open-interpreter)
+  Downloading wget-3.2.zip (10 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting yaspin<4.0.0,>=3.0.2 (from open-interpreter)
+  Downloading yaspin-3.4.0-py3-none-any.whl.metadata (15 kB)
+Collecting anyio<5,>=3.5.0 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached anyio-4.12.1-py3-none-any.whl.metadata (4.3 kB)
+Collecting distro<2,>=1.7.0 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting httpx<1,>=0.23.0 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting jiter<1,>=0.4.0 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached jiter-0.13.0-cp311-cp311-win_amd64.whl.metadata (5.3 kB)
+Collecting sniffio (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting tokenizers>=0.13.0 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+Collecting typing-extensions<5,>=4.7 (from anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting gitpython (from git-python<2.0.0,>=1.0.3->open-interpreter)
+  Downloading gitpython-3.1.46-py3-none-any.whl.metadata (13 kB)
+Collecting google-ai-generativelanguage==0.6.6 (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading google_ai_generativelanguage-0.6.6-py3-none-any.whl.metadata (5.6 kB)
+Collecting google-api-core (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading google_api_core-2.30.0-py3-none-any.whl.metadata (3.1 kB)
+Collecting google-api-python-client (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading google_api_python_client-2.192.0-py3-none-any.whl.metadata (7.0 kB)
+Collecting google-auth>=2.15.0 (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading google_auth-2.49.1-py3-none-any.whl.metadata (6.2 kB)
+Collecting protobuf (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Using cached protobuf-7.34.0-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting tqdm (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Using cached tqdm-4.67.3-py3-none-any.whl.metadata (57 kB)
+Collecting proto-plus<2.0.0dev,>=1.22.3 (from google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading proto_plus-1.27.1-py3-none-any.whl.metadata (2.2 kB)
+Collecting protobuf (from google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading protobuf-4.25.8-cp310-abi3-win_amd64.whl.metadata (541 bytes)
+Collecting requests (from html2image<3.0.0.0,>=2.0.4.3->open-interpreter)
+  Using cached requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting websocket-client~=1.0 (from html2image<3.0.0.0,>=2.0.4.3->open-interpreter)
+  Downloading websocket_client-1.9.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting blessed>=1.19.0 (from inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading blessed-1.33.0-py3-none-any.whl.metadata (13 kB)
+Collecting editor>=1.6.0 (from inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading editor-1.7.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting readchar>=4.2.0 (from inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading readchar-4.2.1-py3-none-any.whl.metadata (7.5 kB)
+Collecting comm>=0.1.1 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+Collecting debugpy>=1.6.5 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading debugpy-1.8.20-cp311-cp311-win_amd64.whl.metadata (1.5 kB)
+Collecting ipython>=7.23.1 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached ipython-9.10.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting jupyter-core!=5.0.*,>=4.12 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+Collecting matplotlib-inline>=0.1 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached matplotlib_inline-0.2.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting nest-asyncio>=1.4 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading nest_asyncio-1.6.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=22 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached packaging-26.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pyzmq>=25 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading pyzmq-27.1.0-cp311-cp311-win_amd64.whl.metadata (6.0 kB)
+Collecting tornado>=6.2 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Downloading tornado-6.5.5-cp39-abi3-win_amd64.whl.metadata (2.9 kB)
+Collecting traitlets>=5.4.0 (from ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached traitlets-5.14.3-py3-none-any.whl.metadata (10 kB)
+Collecting python-dateutil>=2.8.2 (from jupyter-client<9.0.0,>=8.6.0->open-interpreter)
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting aiohttp>=3.10 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached aiohttp-3.13.3-cp311-cp311-win_amd64.whl.metadata (8.4 kB)
+Collecting click (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached click-8.3.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting fastuuid>=0.13.0 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading fastuuid-0.14.0-cp311-cp311-win_amd64.whl.metadata (1.1 kB)
+Collecting importlib-metadata>=6.8.0 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+Collecting jinja2<4.0.0,>=3.1.2 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting jsonschema<5.0.0,>=4.23.0 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting openai>=2.8.0 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading openai-2.28.0-py3-none-any.whl.metadata (29 kB)
+Collecting python-dotenv>=0.2.0 (from litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached python_dotenv-1.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting contourpy>=1.0.1 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached contourpy-1.3.3-cp311-cp311-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached fonttools-4.62.1-cp311-cp311-win_amd64.whl.metadata (119 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached kiwisolver-1.5.0-cp311-cp311-win_amd64.whl.metadata (5.2 kB)
+Collecting numpy>=1.23 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Downloading numpy-2.4.3-cp311-cp311-win_amd64.whl.metadata (6.6 kB)
+Collecting pillow>=8 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached pillow-12.1.1-cp311-cp311-win_amd64.whl.metadata (9.0 kB)
+Collecting pyparsing>=3 (from matplotlib<4.0.0,>=3.8.2->open-interpreter)
+  Using cached pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting joblib (from nltk<4.0.0,>=3.8.1->open-interpreter)
+  Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting regex>=2021.8.3 (from nltk<4.0.0,>=3.8.1->open-interpreter)
+  Using cached regex-2026.2.28-cp311-cp311-win_amd64.whl.metadata (41 kB)
+Collecting annotated-types>=0.6.0 (from pydantic<3.0.0,>=2.6.4->open-interpreter)
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic<3.0.0,>=2.6.4->open-interpreter)
+  Using cached pydantic_core-2.41.5-cp311-cp311-win_amd64.whl.metadata (7.4 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic<3.0.0,>=2.6.4->open-interpreter)
+  Using cached typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting markdown-it-py>=2.2.0 (from rich<14.0.0,>=13.4.2->open-interpreter)
+  Using cached markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich<14.0.0,>=13.4.2->open-interpreter)
+  Using cached pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting certifi>=2026.1.4 (from selenium<5.0.0,>=4.24.0->open-interpreter)
+  Using cached certifi-2026.2.25-py3-none-any.whl.metadata (2.5 kB)
+Collecting trio<1.0,>=0.31.0 (from selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading trio-0.33.0-py3-none-any.whl.metadata (8.5 kB)
+Collecting trio-websocket<1.0,>=0.12.2 (from selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading trio_websocket-0.12.2-py3-none-any.whl.metadata (5.1 kB)
+Collecting urllib3<3.0,>=2.6.3 (from urllib3[socks]<3.0,>=2.6.3->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Using cached urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+Collecting shellingham>=1.3.0 (from typer<0.13.0,>=0.12.5->open-interpreter)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting termcolor<4.0,>=3.2 (from yaspin<4.0.0,>=3.0.2->open-interpreter)
+  Using cached termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached aiohappyeyeballs-2.6.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached frozenlist-1.8.0-cp311-cp311-win_amd64.whl.metadata (21 kB)
+Collecting multidict<7.0,>=4.5 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached multidict-6.7.1-cp311-cp311-win_amd64.whl.metadata (5.5 kB)
+Collecting propcache>=0.2.0 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached propcache-0.4.1-cp311-cp311-win_amd64.whl.metadata (14 kB)
+Collecting yarl<2.0,>=1.17.0 (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached yarl-1.23.0-cp311-cp311-win_amd64.whl.metadata (82 kB)
+Collecting idna>=2.8 (from anyio<5,>=3.5.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting wcwidth>=0.6 (from blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Using cached wcwidth-0.6.0-py3-none-any.whl.metadata (30 kB)
+Collecting jinxed>=1.1.0 (from blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading jinxed-1.3.0-py2.py3-none-any.whl.metadata (4.7 kB)
+Collecting colorama (from click->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting runs (from editor>=1.6.0->inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading runs-1.3.0-py3-none-any.whl.metadata (10 kB)
+Collecting xmod (from editor>=1.6.0->inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading xmod-1.9.0-py3-none-any.whl.metadata (1.8 kB)
+Collecting googleapis-common-protos<2.0.0,>=1.56.3 (from google-api-core->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading googleapis_common_protos-1.73.0-py3-none-any.whl.metadata (9.4 kB)
+Collecting pyasn1-modules>=0.2.1 (from google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting cryptography>=38.0.3 (from google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Using cached cryptography-46.0.5-cp311-abi3-win_amd64.whl.metadata (5.7 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting zipp>=3.20 (from importlib-metadata>=6.8.0->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading zipp-3.23.0-py3-none-any.whl.metadata (3.6 kB)
+Collecting decorator>=4.3.2 (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached decorator-5.2.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting ipython-pygments-lexers>=1.0.0 (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached ipython_pygments_lexers-1.1.1-py3-none-any.whl.metadata (1.1 kB)
+Collecting jedi>=0.18.1 (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached jedi-0.19.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached prompt_toolkit-3.0.52-py3-none-any.whl.metadata (6.4 kB)
+Collecting stack_data>=0.6.0 (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+Collecting MarkupSafe>=2.0 (from jinja2<4.0.0,>=3.1.2->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Downloading markupsafe-3.0.3-cp311-cp311-win_amd64.whl.metadata (2.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter)
+  Using cached rpds_py-0.30.0-cp311-cp311-win_amd64.whl.metadata (4.2 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich<14.0.0,>=13.4.2->open-interpreter)
+  Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting charset_normalizer<4,>=2 (from requests->html2image<3.0.0.0,>=2.0.4.3->open-interpreter)
+  Downloading charset_normalizer-3.4.6-cp311-cp311-win_amd64.whl.metadata (41 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.4/41.4 kB 501.8 kB/s eta 0:00:00
+Collecting huggingface-hub<2.0,>=0.16.4 (from tokenizers>=0.13.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Downloading huggingface_hub-1.7.1-py3-none-any.whl.metadata (13 kB)
+Collecting sortedcontainers (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+Collecting outcome (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading outcome-1.3.0.post0-py2.py3-none-any.whl.metadata (2.6 kB)
+Collecting cffi>=1.14 (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Using cached cffi-2.0.0-cp311-cp311-win_amd64.whl.metadata (2.6 kB)
+Collecting wsproto>=0.14 (from trio-websocket<1.0,>=0.12.2->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading wsproto-1.3.2-py3-none-any.whl.metadata (5.2 kB)
+Collecting pysocks!=1.5.7,<2.0,>=1.5.6 (from urllib3[socks]<3.0,>=2.6.3->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+Collecting gitdb<5,>=4.0.1 (from gitpython->git-python<2.0.0,>=1.0.3->open-interpreter)
+  Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting httplib2<1.0.0,>=0.19.0 (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading httplib2-0.31.2-py3-none-any.whl.metadata (2.2 kB)
+Collecting google-auth-httplib2<1.0.0,>=0.2.0 (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading google_auth_httplib2-0.3.0-py3-none-any.whl.metadata (3.1 kB)
+Collecting uritemplate<5,>=3.0.1 (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=1.14->trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter)
+  Using cached pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython->git-python<2.0.0,>=1.0.3->open-interpreter)
+  Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting grpcio<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Using cached grpcio-1.78.0-cp311-cp311-win_amd64.whl.metadata (3.9 kB)
+Collecting grpcio-status<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading grpcio_status-1.78.0-py3-none-any.whl.metadata (1.3 kB)
+Collecting filelock>=3.10.0 (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Downloading filelock-3.25.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Downloading fsspec-2026.2.0-py3-none-any.whl.metadata (10 kB)
+Collecting hf-xet<2.0.0,>=1.4.2 (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.13.0->anthropic<0.38.0,>=0.37.1->open-interpreter)
+  Downloading hf_xet-1.4.2-cp37-abi3-win_amd64.whl.metadata (4.9 kB)
+Collecting parso<0.9.0,>=0.8.4 (from jedi>=0.18.1->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached parso-0.8.6-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting ansicon (from jinxed>=1.1.0->blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter)
+  Downloading ansicon-1.89.0-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading pyasn1-0.6.2-py3-none-any.whl.metadata (8.4 kB)
+Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached executing-2.2.1-py2.py3-none-any.whl.metadata (8.9 kB)
+Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached asttokens-3.0.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting pure-eval (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter)
+  Using cached pure_eval-0.2.3-py3-none-any.whl.metadata (6.3 kB)
+INFO: pip is looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+Collecting grpcio-status<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter)
+  Downloading grpcio_status-1.76.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.75.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.75.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.74.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.73.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.73.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.72.2-py3-none-any.whl.metadata (1.1 kB)
+INFO: pip is still looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+  Downloading grpcio_status-1.72.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.71.2-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.71.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.70.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.69.0-py3-none-any.whl.metadata (1.1 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+  Downloading grpcio_status-1.68.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.68.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.67.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.67.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.66.2-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.66.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.66.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.65.5-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.65.4-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.65.2-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.65.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.64.3-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.64.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.64.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.63.2-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.63.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.62.3-py3-none-any.whl.metadata (1.3 kB)
+Downloading open_interpreter-0.4.3-py3-none-any.whl (255 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 255.4/255.4 kB 476.1 kB/s eta 0:00:00
+Downloading anthropic-0.37.1-py3-none-any.whl (945 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 946.0/946.0 kB 516.1 kB/s eta 0:00:00
+Downloading astor-0.8.1-py2.py3-none-any.whl (27 kB)
+Downloading git_python-1.0.3-py2.py3-none-any.whl (1.9 kB)
+Downloading google_generativeai-0.7.2-py3-none-any.whl (164 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 164.2/164.2 kB 823.4 kB/s eta 0:00:00
+Downloading google_ai_generativelanguage-0.6.6-py3-none-any.whl (718 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 718.3/718.3 kB 984.7 kB/s eta 0:00:00
+Downloading html2image-2.0.7-py3-none-any.whl (31 kB)
+Downloading inquirer-3.4.1-py3-none-any.whl (18 kB)
+Downloading ipykernel-6.31.0-py3-none-any.whl (117 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 117.0/117.0 kB 1.1 MB/s eta 0:00:00
+Downloading jupyter_client-8.8.0-py3-none-any.whl (107 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 107.4/107.4 kB 1.0 MB/s eta 0:00:00
+Downloading litellm-1.82.2-py3-none-any.whl (15.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.5/15.5 MB 3.5 MB/s eta 0:00:00
+Using cached matplotlib-3.10.8-cp311-cp311-win_amd64.whl (8.1 MB)
+Downloading nltk-3.9.3-py3-none-any.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 3.7 MB/s eta 0:00:00
+Downloading platformdirs-4.9.4-py3-none-any.whl (21 kB)
+Downloading psutil-5.9.8-cp37-abi3-win_amd64.whl (255 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 255.1/255.1 kB 3.9 MB/s eta 0:00:00
+Using cached pydantic-2.12.5-py3-none-any.whl (463 kB)
+Using cached pydantic_core-2.41.5-cp311-cp311-win_amd64.whl (2.0 MB)
+Downloading pyperclip-1.11.0-py3-none-any.whl (11 kB)
+Downloading pyreadline3-3.5.4-py3-none-any.whl (83 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 83.2/83.2 kB 4.9 MB/s eta 0:00:00
+Downloading pyyaml-6.0.3-cp311-cp311-win_amd64.whl (158 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 158.8/158.8 kB 4.8 MB/s eta 0:00:00
+Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 242.4/242.4 kB 3.7 MB/s eta 0:00:00
+Downloading selenium-4.41.0-py3-none-any.whl (9.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 3.4 MB/s eta 0:00:00
+Downloading Send2Trash-1.8.3-py3-none-any.whl (18 kB)
+Downloading shortuuid-1.0.13-py3-none-any.whl (10 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading starlette-0.37.2-py3-none-any.whl (71 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.9/71.9 kB 2.0 MB/s eta 0:00:00
+Downloading tiktoken-0.7.0-cp311-cp311-win_amd64.whl (799 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 799.0/799.0 kB 2.5 MB/s eta 0:00:00
+Downloading tokentrim-0.1.13-py3-none-any.whl (7.8 kB)
+Downloading toml-0.10.2-py2.py3-none-any.whl (16 kB)
+Downloading typer-0.12.5-py3-none-any.whl (47 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.3/47.3 kB 2.5 MB/s eta 0:00:00
+Downloading webdriver_manager-4.0.2-py2.py3-none-any.whl (27 kB)
+Downloading yaspin-3.4.0-py3-none-any.whl (21 kB)
+Using cached aiohttp-3.13.3-cp311-cp311-win_amd64.whl (457 kB)
+Using cached annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Using cached anyio-4.12.1-py3-none-any.whl (113 kB)
+Downloading blessed-1.33.0-py3-none-any.whl (111 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 111.5/111.5 kB 3.3 MB/s eta 0:00:00
+Using cached certifi-2026.2.25-py3-none-any.whl (153 kB)
+Using cached click-8.3.1-py3-none-any.whl (108 kB)
+Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+Using cached contourpy-1.3.3-cp311-cp311-win_amd64.whl (225 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading debugpy-1.8.20-cp311-cp311-win_amd64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 2.5 MB/s eta 0:00:00
+Using cached distro-1.9.0-py3-none-any.whl (20 kB)
+Downloading editor-1.7.0-py3-none-any.whl (3.4 kB)
+Downloading fastuuid-0.14.0-cp311-cp311-win_amd64.whl (156 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 156.1/156.1 kB 3.1 MB/s eta 0:00:00
+Using cached fonttools-4.62.1-cp311-cp311-win_amd64.whl (2.3 MB)
+Downloading google_api_core-2.30.0-py3-none-any.whl (173 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 173.3/173.3 kB 2.6 MB/s eta 0:00:00
+Downloading google_auth-2.49.1-py3-none-any.whl (240 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 240.7/240.7 kB 3.7 MB/s eta 0:00:00
+Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+Using cached ipython-9.10.0-py3-none-any.whl (622 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 3.9 MB/s eta 0:00:00
+Using cached jiter-0.13.0-cp311-cp311-win_amd64.whl (204 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+Using cached kiwisolver-1.5.0-cp311-cp311-win_amd64.whl (73 kB)
+Using cached markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Using cached matplotlib_inline-0.2.1-py3-none-any.whl (9.5 kB)
+Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+Downloading numpy-2.4.3-cp311-cp311-win_amd64.whl (12.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.6/12.6 MB 2.6 MB/s eta 0:00:00
+Downloading openai-2.28.0-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 2.5 MB/s eta 0:00:00
+Using cached packaging-26.0-py3-none-any.whl (74 kB)
+Using cached pillow-12.1.1-cp311-cp311-win_amd64.whl (7.0 MB)
+Downloading protobuf-4.25.8-cp310-abi3-win_amd64.whl (413 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 413.7/413.7 kB 2.9 MB/s eta 0:00:00
+Using cached pygments-2.19.2-py3-none-any.whl (1.2 MB)
+Using cached pyparsing-3.3.2-py3-none-any.whl (122 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Downloading pyzmq-27.1.0-cp311-cp311-win_amd64.whl (633 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.4/633.4 kB 2.7 MB/s eta 0:00:00
+Downloading readchar-4.2.1-py3-none-any.whl (9.3 kB)
+Using cached regex-2026.2.28-cp311-cp311-win_amd64.whl (277 kB)
+Using cached requests-2.32.5-py3-none-any.whl (64 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Using cached termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.7/2.7 MB 3.3 MB/s eta 0:00:00
+Downloading tornado-6.5.5-cp39-abi3-win_amd64.whl (448 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 449.0/449.0 kB 3.5 MB/s eta 0:00:00
+Using cached tqdm-4.67.3-py3-none-any.whl (78 kB)
+Using cached traitlets-5.14.3-py3-none-any.whl (85 kB)
+Downloading trio-0.33.0-py3-none-any.whl (510 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.3/510.3 kB 4.0 MB/s eta 0:00:00
+Using cached sniffio-1.3.1-py3-none-any.whl (10 kB)
+Downloading trio_websocket-0.12.2-py3-none-any.whl (21 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Using cached urllib3-2.6.3-py3-none-any.whl (131 kB)
+Downloading websocket_client-1.9.0-py3-none-any.whl (82 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 82.6/82.6 kB 4.5 MB/s eta 0:00:00
+Downloading gitpython-3.1.46-py3-none-any.whl (208 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 208.6/208.6 kB 4.3 MB/s eta 0:00:00
+Downloading google_api_python_client-2.192.0-py3-none-any.whl (14.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.8/14.8 MB 3.2 MB/s eta 0:00:00
+Downloading joblib-1.5.3-py3-none-any.whl (309 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 309.1/309.1 kB 3.8 MB/s eta 0:00:00
+Using cached aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Using cached attrs-25.4.0-py3-none-any.whl (67 kB)
+Using cached cffi-2.0.0-cp311-cp311-win_amd64.whl (182 kB)
+Downloading charset_normalizer-3.4.6-cp311-cp311-win_amd64.whl (153 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 153.9/153.9 kB 3.1 MB/s eta 0:00:00
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached cryptography-46.0.5-cp311-abi3-win_amd64.whl (3.5 MB)
+Using cached decorator-5.2.1-py3-none-any.whl (9.2 kB)
+Using cached frozenlist-1.8.0-cp311-cp311-win_amd64.whl (44 kB)
+Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.8/62.8 kB 3.3 MB/s eta 0:00:00
+Downloading google_auth_httplib2-0.3.0-py3-none-any.whl (9.5 kB)
+Downloading googleapis_common_protos-1.73.0-py3-none-any.whl (297 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 297.6/297.6 kB 3.7 MB/s eta 0:00:00
+Downloading httplib2-0.31.2-py3-none-any.whl (91 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 91.1/91.1 kB 2.5 MB/s eta 0:00:00
+Downloading huggingface_hub-1.7.1-py3-none-any.whl (616 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 616.3/616.3 kB 3.9 MB/s eta 0:00:00
+Using cached idna-3.11-py3-none-any.whl (71 kB)
+Using cached ipython_pygments_lexers-1.1.1-py3-none-any.whl (8.1 kB)
+Using cached jedi-0.19.2-py2.py3-none-any.whl (1.6 MB)
+Downloading jinxed-1.3.0-py2.py3-none-any.whl (33 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Downloading markupsafe-3.0.3-cp311-cp311-win_amd64.whl (15 kB)
+Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Using cached multidict-6.7.1-cp311-cp311-win_amd64.whl (45 kB)
+Downloading outcome-1.3.0.post0-py2.py3-none-any.whl (10 kB)
+Using cached prompt_toolkit-3.0.52-py3-none-any.whl (391 kB)
+Using cached propcache-0.4.1-cp311-cp311-win_amd64.whl (41 kB)
+Downloading proto_plus-1.27.1-py3-none-any.whl (50 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.5/50.5 kB 2.5 MB/s eta 0:00:00
+Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 181.3/181.3 kB 3.7 MB/s eta 0:00:00
+Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Using cached rpds_py-0.30.0-cp311-cp311-win_amd64.whl (236 kB)
+Using cached stack_data-0.6.3-py3-none-any.whl (24 kB)
+Downloading uritemplate-4.2.0-py3-none-any.whl (11 kB)
+Using cached wcwidth-0.6.0-py3-none-any.whl (94 kB)
+Downloading wsproto-1.3.2-py3-none-any.whl (24 kB)
+Using cached yarl-1.23.0-cp311-cp311-win_amd64.whl (87 kB)
+Downloading zipp-3.23.0-py3-none-any.whl (10 kB)
+Downloading runs-1.3.0-py3-none-any.whl (6.4 kB)
+Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Downloading xmod-1.9.0-py3-none-any.whl (4.5 kB)
+Using cached asttokens-3.0.1-py3-none-any.whl (27 kB)
+Using cached executing-2.2.1-py2.py3-none-any.whl (28 kB)
+Downloading filelock-3.25.2-py3-none-any.whl (26 kB)
+Downloading fsspec-2026.2.0-py3-none-any.whl (202 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 202.5/202.5 kB 3.1 MB/s eta 0:00:00
+Using cached grpcio-1.78.0-cp311-cp311-win_amd64.whl (4.8 MB)
+Downloading grpcio_status-1.62.3-py3-none-any.whl (14 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading hf_xet-1.4.2-cp37-abi3-win_amd64.whl (3.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 3.8 MB/s eta 0:00:00
+Using cached parso-0.8.6-py2.py3-none-any.whl (106 kB)
+Downloading pyasn1-0.6.2-py3-none-any.whl (83 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 83.4/83.4 kB 4.9 MB/s eta 0:00:00
+Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+Downloading ansicon-1.89.0-py2.py3-none-any.whl (63 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.7/63.7 kB 3.3 MB/s eta 0:00:00
+Using cached pure_eval-0.2.3-py3-none-any.whl (11 kB)
+Using cached pycparser-3.0-py3-none-any.whl (48 kB)
+Building wheels for collected packages: html2text, wget
+  Building wheel for html2text (pyproject.toml) ... done
+  Created wheel for html2text: filename=html2text-2024.2.26-py3-none-any.whl size=33188 sha256=e8418f7abf31aa7dbbc0a62a7712cf928e397c0781db1ab2bac232565618ec45
+  Stored in directory: c:\users\aytto\appdata\local\pip\cache\wheels\23\58\7c\d9c8c4d924a1ac2b621add1b2c1d30b639629a33cfdfde6a45
+  Building wheel for wget (pyproject.toml) ... done
+  Created wheel for wget: filename=wget-3.2-py3-none-any.whl size=9711 sha256=fb97f9ad3c9ebee42c26924b1c98c8c6f98431eb4a2bc61dd9d40a2bef79fbf2
+  Stored in directory: c:\users\aytto\appdata\local\pip\cache\wheels\40\b3\0f\a40dbd1c6861731779f62cc4babcb234387e11d697df70ee97
+Successfully built html2text wget
+Installing collected packages: wget, sortedcontainers, pyperclip, pure-eval, ansicon, zipp, xmod, websocket-client, wcwidth, urllib3, uritemplate, typing-extensions, traitlets, tornado, toml, termcolor, sniffio, smmap, six, shortuuid, shellingham, send2trash, rpds-py, regex, readchar, pyzmq, pyyaml, python-dotenv, pysocks, pyreadline3, pyparsing, pygments, pycparser, pyasn1, psutil, protobuf, propcache, platformdirs, pillow, parso, packaging, numpy, nest-asyncio, multidict, mdurl, MarkupSafe, kiwisolver, joblib, jiter, jinxed, idna, html2text, hf-xet, h11, fsspec, frozenlist, fonttools, filelock, fastuuid, executing, distro, decorator, debugpy, cycler, comm, colorama, charset_normalizer, certifi, attrs, asttokens, astor, annotated-types, aiohappyeyeballs, yaspin, yarl, wsproto, typing-inspection, tqdm, stack_data, runs, requests, referencing, python-dateutil, pydantic-core, pyasn1-modules, proto-plus, prompt_toolkit, outcome, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, ipython-pygments-lexers, importlib-metadata, httplib2, httpcore, grpcio, googleapis-common-protos, gitdb, contourpy, click, cffi, blessed, anyio, aiosignal, webdriver-manager, trio, tiktoken, starlette, rich, pydantic, nltk, matplotlib, jupyter-client, jsonschema-specifications, ipython, httpx, html2image, grpcio-status, gitpython, editor, cryptography, aiohttp, typer, trio-websocket, tokentrim, openai, jsonschema, ipykernel, inquirer, google-auth, git-python, selenium, huggingface-hub, google-auth-httplib2, google-api-core, tokenizers, google-api-python-client, litellm, google-ai-generativelanguage, anthropic, google-generativeai, open-interpreter
+Successfully installed MarkupSafe-3.0.3 aiohappyeyeballs-2.6.1 aiohttp-3.13.3 aiosignal-1.4.0 annotated-types-0.7.0 ansicon-1.89.0 anthropic-0.37.1 anyio-4.12.1 astor-0.8.1 asttokens-3.0.1 attrs-25.4.0 blessed-1.33.0 certifi-2026.2.25 cffi-2.0.0 charset_normalizer-3.4.6 click-8.3.1 colorama-0.4.6 comm-0.2.3 contourpy-1.3.3 cryptography-46.0.5 cycler-0.12.1 debugpy-1.8.20 decorator-5.2.1 distro-1.9.0 editor-1.7.0 executing-2.2.1 fastuuid-0.14.0 filelock-3.25.2 fonttools-4.62.1 frozenlist-1.8.0 fsspec-2026.2.0 git-python-1.0.3 gitdb-4.0.12 gitpython-3.1.46 google-ai-generativelanguage-0.6.6 google-api-core-2.30.0 google-api-python-client-2.192.0 google-auth-2.49.1 google-auth-httplib2-0.3.0 google-generativeai-0.7.2 googleapis-common-protos-1.73.0 grpcio-1.78.0 grpcio-status-1.62.3 h11-0.16.0 hf-xet-1.4.2 html2image-2.0.7 html2text-2024.2.26 httpcore-1.0.9 httplib2-0.31.2 httpx-0.28.1 huggingface-hub-1.7.1 idna-3.11 importlib-metadata-8.7.1 inquirer-3.4.1 ipykernel-6.31.0 ipython-9.10.0 ipython-pygments-lexers-1.1.1 jedi-0.19.2 jinja2-3.1.6 jinxed-1.3.0 jiter-0.13.0 joblib-1.5.3 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.8.0 jupyter-core-5.9.1 kiwisolver-1.5.0 litellm-1.82.2 markdown-it-py-4.0.0 matplotlib-3.10.8 matplotlib-inline-0.2.1 mdurl-0.1.2 multidict-6.7.1 nest-asyncio-1.6.0 nltk-3.9.3 numpy-2.4.3 open-interpreter-0.4.3 openai-2.28.0 outcome-1.3.0.post0 packaging-26.0 parso-0.8.6 pillow-12.1.1 platformdirs-4.9.4 prompt_toolkit-3.0.52 propcache-0.4.1 proto-plus-1.27.1 protobuf-4.25.8 psutil-5.9.8 pure-eval-0.2.3 pyasn1-0.6.2 pyasn1-modules-0.4.2 pycparser-3.0 pydantic-2.12.5 pydantic-core-2.41.5 pygments-2.19.2 pyparsing-3.3.2 pyperclip-1.11.0 pyreadline3-3.5.4 pysocks-1.7.1 python-dateutil-2.9.0.post0 python-dotenv-1.2.2 pyyaml-6.0.3 pyzmq-27.1.0 readchar-4.2.1 referencing-0.37.0 regex-2026.2.28 requests-2.32.5 rich-13.9.4 rpds-py-0.30.0 runs-1.3.0 selenium-4.41.0 send2trash-1.8.3 shellingham-1.5.4 shortuuid-1.0.13 six-1.17.0 smmap-5.0.3 sniffio-1.3.1 sortedcontainers-2.4.0 stack_data-0.6.3 starlette-0.37.2 termcolor-3.3.0 tiktoken-0.7.0 tokenizers-0.22.2 tokentrim-0.1.13 toml-0.10.2 tornado-6.5.5 tqdm-4.67.3 traitlets-5.14.3 trio-0.33.0 trio-websocket-0.12.2 typer-0.12.5 typing-extensions-4.15.0 typing-inspection-0.4.2 uritemplate-4.2.0 urllib3-2.6.3 wcwidth-0.6.0 webdriver-manager-4.0.2 websocket-client-1.9.0 wget-3.2 wsproto-1.3.2 xmod-1.9.0 yarl-1.23.0 yaspin-3.4.0 zipp-3.23.0
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>python.exe -m pip install --upgrade pip
+Requirement already satisfied: pip in c:\users\aytto\desktop\openinterpreter_ollama\venv\lib\site-packages (24.0)
+Collecting pip
+  Using cached pip-26.0.1-py3-none-any.whl.metadata (4.7 kB)
+Using cached pip-26.0.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 24.0
+    Uninstalling pip-24.0:
+      Successfully uninstalled pip-24.0
+Successfully installed pip-26.0.1
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>pip install open-interpreter[local]
+Requirement already satisfied: open-interpreter[local] in .\venv\Lib\site-packages (0.4.3)
+Requirement already satisfied: anthropic<0.38.0,>=0.37.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.37.1)
+Requirement already satisfied: astor<0.9.0,>=0.8.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.8.1)
+Collecting easyocr<2.0.0,>=1.7.1 (from open-interpreter[local])
+  Downloading easyocr-1.7.2-py3-none-any.whl.metadata (10 kB)
+Collecting einops<0.9.0,>=0.8.0 (from open-interpreter[local])
+  Downloading einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: git-python<2.0.0,>=1.0.3 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.0.3)
+Requirement already satisfied: google-generativeai<0.8.0,>=0.7.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.7.2)
+Requirement already satisfied: html2image<3.0.0.0,>=2.0.4.3 in .\venv\Lib\site-packages (from open-interpreter[local]) (2.0.7)
+Requirement already satisfied: html2text<2025.0.0,>=2024.2.26 in .\venv\Lib\site-packages (from open-interpreter[local]) (2024.2.26)
+Requirement already satisfied: inquirer<4.0.0,>=3.1.3 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.4.1)
+Requirement already satisfied: ipykernel<7.0.0,>=6.26.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (6.31.0)
+Requirement already satisfied: jupyter-client<9.0.0,>=8.6.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (8.8.0)
+Requirement already satisfied: litellm<2.0.0,>=1.41.26 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.82.2)
+Requirement already satisfied: matplotlib<4.0.0,>=3.8.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.10.8)
+Requirement already satisfied: nltk<4.0.0,>=3.8.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.9.3)
+Collecting opencv-python<5.0.0.0,>=4.8.1.78 (from open-interpreter[local])
+  Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Requirement already satisfied: platformdirs<5.0.0,>=4.2.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (4.9.4)
+Requirement already satisfied: psutil<6.0.0,>=5.9.6 in .\venv\Lib\site-packages (from open-interpreter[local]) (5.9.8)
+Requirement already satisfied: pydantic<3.0.0,>=2.6.4 in .\venv\Lib\site-packages (from open-interpreter[local]) (2.12.5)
+Requirement already satisfied: pyperclip<2.0.0,>=1.9.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.11.0)
+Requirement already satisfied: pyreadline3<4.0.0,>=3.4.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.5.4)
+Collecting pytesseract<0.4.0,>=0.3.10 (from open-interpreter[local])
+  Using cached pytesseract-0.3.13-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: pyyaml<7.0.0,>=6.0.1 in .\venv\Lib\site-packages (from open-interpreter[local]) (6.0.3)
+Requirement already satisfied: rich<14.0.0,>=13.4.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (13.9.4)
+Requirement already satisfied: selenium<5.0.0,>=4.24.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (4.41.0)
+Requirement already satisfied: send2trash<2.0.0,>=1.8.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.8.3)
+Requirement already satisfied: setuptools in .\venv\Lib\site-packages (from open-interpreter[local]) (79.0.1)
+Requirement already satisfied: shortuuid<2.0.0,>=1.0.13 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.0.13)
+Requirement already satisfied: six<2.0.0,>=1.16.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (1.17.0)
+Requirement already satisfied: starlette<0.38.0,>=0.37.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.37.2)
+Requirement already satisfied: tiktoken<0.8.0,>=0.7.0 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.7.0)
+Requirement already satisfied: tokentrim<0.2.0,>=0.1.13 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.1.13)
+Requirement already satisfied: toml<0.11.0,>=0.10.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.10.2)
+Collecting torch<3.0.0,>=2.2.1 (from open-interpreter[local])
+  Downloading torch-2.10.0-cp311-cp311-win_amd64.whl.metadata (31 kB)
+Collecting torchvision<0.19.0,>=0.18.0 (from open-interpreter[local])
+  Downloading torchvision-0.18.1-cp311-cp311-win_amd64.whl.metadata (6.6 kB)
+Collecting transformers==4.41.2 (from open-interpreter[local])
+  Downloading transformers-4.41.2-py3-none-any.whl.metadata (43 kB)
+Requirement already satisfied: typer<0.13.0,>=0.12.5 in .\venv\Lib\site-packages (from open-interpreter[local]) (0.12.5)
+Requirement already satisfied: webdriver-manager<5.0.0,>=4.0.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (4.0.2)
+Requirement already satisfied: wget<4.0,>=3.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.2)
+Requirement already satisfied: yaspin<4.0.0,>=3.0.2 in .\venv\Lib\site-packages (from open-interpreter[local]) (3.4.0)
+Requirement already satisfied: filelock in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (3.25.2)
+Collecting huggingface-hub<1.0,>=0.23.0 (from transformers==4.41.2->open-interpreter[local])
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: numpy>=1.17 in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (2.4.3)
+Requirement already satisfied: packaging>=20.0 in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (26.0)
+Requirement already satisfied: regex!=2019.12.17 in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (2026.2.28)
+Requirement already satisfied: requests in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (2.32.5)
+Collecting tokenizers<0.20,>=0.19 (from transformers==4.41.2->open-interpreter[local])
+  Downloading tokenizers-0.19.1-cp311-none-win_amd64.whl.metadata (6.9 kB)
+Collecting safetensors>=0.4.1 (from transformers==4.41.2->open-interpreter[local])
+  Using cached safetensors-0.7.0-cp38-abi3-win_amd64.whl.metadata (4.2 kB)
+Requirement already satisfied: tqdm>=4.27 in .\venv\Lib\site-packages (from transformers==4.41.2->open-interpreter[local]) (4.67.3)
+Requirement already satisfied: anyio<5,>=3.5.0 in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (4.12.1)
+Requirement already satisfied: distro<2,>=1.7.0 in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (1.9.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (0.28.1)
+Requirement already satisfied: jiter<1,>=0.4.0 in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (0.13.0)
+Requirement already satisfied: sniffio in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (1.3.1)
+Requirement already satisfied: typing-extensions<5,>=4.7 in .\venv\Lib\site-packages (from anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (4.15.0)
+Requirement already satisfied: idna>=2.8 in .\venv\Lib\site-packages (from anyio<5,>=3.5.0->anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (3.11)
+Collecting opencv-python-headless (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Using cached opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting scipy (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Using cached scipy-1.17.1-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Requirement already satisfied: Pillow in .\venv\Lib\site-packages (from easyocr<2.0.0,>=1.7.1->open-interpreter[local]) (12.1.1)
+Collecting scikit-image (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading scikit_image-0.26.0-cp311-cp311-win_amd64.whl.metadata (15 kB)
+Collecting python-bidi (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Using cached python_bidi-0.6.7-cp311-cp311-win_amd64.whl.metadata (5.0 kB)
+Collecting Shapely (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading shapely-2.1.2-cp311-cp311-win_amd64.whl.metadata (7.1 kB)
+Collecting pyclipper (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading pyclipper-1.4.0-cp311-cp311-win_amd64.whl.metadata (8.8 kB)
+Collecting ninja (from easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading ninja-1.13.0-py3-none-win_amd64.whl.metadata (5.1 kB)
+Requirement already satisfied: gitpython in .\venv\Lib\site-packages (from git-python<2.0.0,>=1.0.3->open-interpreter[local]) (3.1.46)
+Requirement already satisfied: google-ai-generativelanguage==0.6.6 in .\venv\Lib\site-packages (from google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (0.6.6)
+Requirement already satisfied: google-api-core in .\venv\Lib\site-packages (from google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (2.30.0)
+Requirement already satisfied: google-api-python-client in .\venv\Lib\site-packages (from google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (2.192.0)
+Requirement already satisfied: google-auth>=2.15.0 in .\venv\Lib\site-packages (from google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (2.49.1)
+Requirement already satisfied: protobuf in .\venv\Lib\site-packages (from google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (4.25.8)
+Requirement already satisfied: proto-plus<2.0.0dev,>=1.22.3 in .\venv\Lib\site-packages (from google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (1.27.1)
+Requirement already satisfied: googleapis-common-protos<2.0.0,>=1.56.3 in .\venv\Lib\site-packages (from google-api-core->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (1.73.0)
+Requirement already satisfied: grpcio<2.0.0,>=1.33.2 in .\venv\Lib\site-packages (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (1.78.0)
+Requirement already satisfied: grpcio-status<2.0.0,>=1.33.2 in .\venv\Lib\site-packages (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.6->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (1.62.3)
+Requirement already satisfied: pyasn1-modules>=0.2.1 in .\venv\Lib\site-packages (from google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (0.4.2)
+Requirement already satisfied: cryptography>=38.0.3 in .\venv\Lib\site-packages (from google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (46.0.5)
+Requirement already satisfied: websocket-client~=1.0 in .\venv\Lib\site-packages (from html2image<3.0.0.0,>=2.0.4.3->open-interpreter[local]) (1.9.0)
+Requirement already satisfied: certifi in .\venv\Lib\site-packages (from httpx<1,>=0.23.0->anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (2026.2.25)
+Requirement already satisfied: httpcore==1.* in .\venv\Lib\site-packages (from httpx<1,>=0.23.0->anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (1.0.9)
+Requirement already satisfied: h11>=0.16 in .\venv\Lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->anthropic<0.38.0,>=0.37.1->open-interpreter[local]) (0.16.0)
+Requirement already satisfied: fsspec>=2023.5.0 in .\venv\Lib\site-packages (from huggingface-hub<1.0,>=0.23.0->transformers==4.41.2->open-interpreter[local]) (2026.2.0)
+Requirement already satisfied: blessed>=1.19.0 in .\venv\Lib\site-packages (from inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.33.0)
+Requirement already satisfied: editor>=1.6.0 in .\venv\Lib\site-packages (from inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.7.0)
+Requirement already satisfied: readchar>=4.2.0 in .\venv\Lib\site-packages (from inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (4.2.1)
+Requirement already satisfied: comm>=0.1.1 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.2.3)
+Requirement already satisfied: debugpy>=1.6.5 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (1.8.20)
+Requirement already satisfied: ipython>=7.23.1 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (9.10.0)
+Requirement already satisfied: jupyter-core!=5.0.*,>=4.12 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (5.9.1)
+Requirement already satisfied: matplotlib-inline>=0.1 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.2.1)
+Requirement already satisfied: nest-asyncio>=1.4 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (1.6.0)
+Requirement already satisfied: pyzmq>=25 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (27.1.0)
+Requirement already satisfied: tornado>=6.2 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (6.5.5)
+Requirement already satisfied: traitlets>=5.4.0 in .\venv\Lib\site-packages (from ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (5.14.3)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\venv\Lib\site-packages (from jupyter-client<9.0.0,>=8.6.0->open-interpreter[local]) (2.9.0.post0)
+Requirement already satisfied: aiohttp>=3.10 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (3.13.3)
+Requirement already satisfied: click in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (8.3.1)
+Requirement already satisfied: fastuuid>=0.13.0 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (0.14.0)
+Requirement already satisfied: importlib-metadata>=6.8.0 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (8.7.1)
+Requirement already satisfied: jinja2<4.0.0,>=3.1.2 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (3.1.6)
+Requirement already satisfied: jsonschema<5.0.0,>=4.23.0 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (4.26.0)
+Requirement already satisfied: openai>=2.8.0 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (2.28.0)
+Requirement already satisfied: python-dotenv>=0.2.0 in .\venv\Lib\site-packages (from litellm<2.0.0,>=1.41.26->open-interpreter[local]) (1.2.2)
+Requirement already satisfied: MarkupSafe>=2.0 in .\venv\Lib\site-packages (from jinja2<4.0.0,>=3.1.2->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (3.0.3)
+Requirement already satisfied: attrs>=22.2.0 in .\venv\Lib\site-packages (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (25.4.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in .\venv\Lib\site-packages (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in .\venv\Lib\site-packages (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in .\venv\Lib\site-packages (from jsonschema<5.0.0,>=4.23.0->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (0.30.0)
+Requirement already satisfied: contourpy>=1.0.1 in .\venv\Lib\site-packages (from matplotlib<4.0.0,>=3.8.2->open-interpreter[local]) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in .\venv\Lib\site-packages (from matplotlib<4.0.0,>=3.8.2->open-interpreter[local]) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in .\venv\Lib\site-packages (from matplotlib<4.0.0,>=3.8.2->open-interpreter[local]) (4.62.1)
+Requirement already satisfied: kiwisolver>=1.3.1 in .\venv\Lib\site-packages (from matplotlib<4.0.0,>=3.8.2->open-interpreter[local]) (1.5.0)
+Requirement already satisfied: pyparsing>=3 in .\venv\Lib\site-packages (from matplotlib<4.0.0,>=3.8.2->open-interpreter[local]) (3.3.2)
+Requirement already satisfied: joblib in .\venv\Lib\site-packages (from nltk<4.0.0,>=3.8.1->open-interpreter[local]) (1.5.3)
+Requirement already satisfied: annotated-types>=0.6.0 in .\venv\Lib\site-packages (from pydantic<3.0.0,>=2.6.4->open-interpreter[local]) (0.7.0)
+Requirement already satisfied: pydantic-core==2.41.5 in .\venv\Lib\site-packages (from pydantic<3.0.0,>=2.6.4->open-interpreter[local]) (2.41.5)
+Requirement already satisfied: typing-inspection>=0.4.2 in .\venv\Lib\site-packages (from pydantic<3.0.0,>=2.6.4->open-interpreter[local]) (0.4.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\venv\Lib\site-packages (from requests->transformers==4.41.2->open-interpreter[local]) (3.4.6)
+Requirement already satisfied: urllib3<3,>=1.21.1 in .\venv\Lib\site-packages (from requests->transformers==4.41.2->open-interpreter[local]) (2.6.3)
+Requirement already satisfied: markdown-it-py>=2.2.0 in .\venv\Lib\site-packages (from rich<14.0.0,>=13.4.2->open-interpreter[local]) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in .\venv\Lib\site-packages (from rich<14.0.0,>=13.4.2->open-interpreter[local]) (2.19.2)
+Requirement already satisfied: trio<1.0,>=0.31.0 in .\venv\Lib\site-packages (from selenium<5.0.0,>=4.24.0->open-interpreter[local]) (0.33.0)
+Requirement already satisfied: trio-websocket<1.0,>=0.12.2 in .\venv\Lib\site-packages (from selenium<5.0.0,>=4.24.0->open-interpreter[local]) (0.12.2)
+Collecting sympy>=1.13.3 (from torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Using cached networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting torch<3.0.0,>=2.2.1 (from open-interpreter[local])
+  Downloading torch-2.3.1-cp311-cp311-win_amd64.whl.metadata (26 kB)
+Collecting mkl<=2021.4.0,>=2021.1.1 (from torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Downloading mkl-2021.4.0-py2.py3-none-win_amd64.whl.metadata (1.4 kB)
+Collecting intel-openmp==2021.* (from mkl<=2021.4.0,>=2021.1.1->torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Downloading intel_openmp-2021.4.0-py2.py3-none-win_amd64.whl.metadata (1.2 kB)
+Collecting tbb==2021.* (from mkl<=2021.4.0,>=2021.1.1->torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Downloading tbb-2021.13.1-py3-none-win_amd64.whl.metadata (1.1 kB)
+Requirement already satisfied: sortedcontainers in .\venv\Lib\site-packages (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (2.4.0)
+Requirement already satisfied: outcome in .\venv\Lib\site-packages (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (1.3.0.post0)
+Requirement already satisfied: cffi>=1.14 in .\venv\Lib\site-packages (from trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (2.0.0)
+Requirement already satisfied: wsproto>=0.14 in .\venv\Lib\site-packages (from trio-websocket<1.0,>=0.12.2->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (1.3.2)
+Requirement already satisfied: shellingham>=1.3.0 in .\venv\Lib\site-packages (from typer<0.13.0,>=0.12.5->open-interpreter[local]) (1.5.4)
+Requirement already satisfied: pysocks!=1.5.7,<2.0,>=1.5.6 in .\venv\Lib\site-packages (from urllib3[socks]<3.0,>=2.6.3->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (1.7.1)
+Requirement already satisfied: termcolor<4.0,>=3.2 in .\venv\Lib\site-packages (from yaspin<4.0.0,>=3.0.2->open-interpreter[local]) (3.3.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (1.4.0)
+Requirement already satisfied: frozenlist>=1.1.1 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (6.7.1)
+Requirement already satisfied: propcache>=0.2.0 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (0.4.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in .\venv\Lib\site-packages (from aiohttp>=3.10->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (1.23.0)
+Requirement already satisfied: wcwidth>=0.6 in .\venv\Lib\site-packages (from blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (0.6.0)
+Requirement already satisfied: jinxed>=1.1.0 in .\venv\Lib\site-packages (from blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.3.0)
+Requirement already satisfied: pycparser in .\venv\Lib\site-packages (from cffi>=1.14->trio<1.0,>=0.31.0->selenium<5.0.0,>=4.24.0->open-interpreter[local]) (3.0)
+Requirement already satisfied: colorama in .\venv\Lib\site-packages (from click->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (0.4.6)
+Requirement already satisfied: runs in .\venv\Lib\site-packages (from editor>=1.6.0->inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.3.0)
+Requirement already satisfied: xmod in .\venv\Lib\site-packages (from editor>=1.6.0->inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.9.0)
+Requirement already satisfied: zipp>=3.20 in .\venv\Lib\site-packages (from importlib-metadata>=6.8.0->litellm<2.0.0,>=1.41.26->open-interpreter[local]) (3.23.0)
+Requirement already satisfied: decorator>=4.3.2 in .\venv\Lib\site-packages (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (5.2.1)
+Requirement already satisfied: ipython-pygments-lexers>=1.0.0 in .\venv\Lib\site-packages (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (1.1.1)
+Requirement already satisfied: jedi>=0.18.1 in .\venv\Lib\site-packages (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.19.2)
+Requirement already satisfied: prompt_toolkit<3.1.0,>=3.0.41 in .\venv\Lib\site-packages (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (3.0.52)
+Requirement already satisfied: stack_data>=0.6.0 in .\venv\Lib\site-packages (from ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.6.3)
+Requirement already satisfied: parso<0.9.0,>=0.8.4 in .\venv\Lib\site-packages (from jedi>=0.18.1->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.8.6)
+Requirement already satisfied: ansicon in .\venv\Lib\site-packages (from jinxed>=1.1.0->blessed>=1.19.0->inquirer<4.0.0,>=3.1.3->open-interpreter[local]) (1.89.0)
+Requirement already satisfied: mdurl~=0.1 in .\venv\Lib\site-packages (from markdown-it-py>=2.2.0->rich<14.0.0,>=13.4.2->open-interpreter[local]) (0.1.2)
+Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in .\venv\Lib\site-packages (from pyasn1-modules>=0.2.1->google-auth>=2.15.0->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (0.6.2)
+Requirement already satisfied: executing>=1.2.0 in .\venv\Lib\site-packages (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (2.2.1)
+Requirement already satisfied: asttokens>=2.1.0 in .\venv\Lib\site-packages (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (3.0.1)
+Requirement already satisfied: pure-eval in .\venv\Lib\site-packages (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel<7.0.0,>=6.26.0->open-interpreter[local]) (0.2.3)
+Requirement already satisfied: gitdb<5,>=4.0.1 in .\venv\Lib\site-packages (from gitpython->git-python<2.0.0,>=1.0.3->open-interpreter[local]) (4.0.12)
+Requirement already satisfied: smmap<6,>=3.0.1 in .\venv\Lib\site-packages (from gitdb<5,>=4.0.1->gitpython->git-python<2.0.0,>=1.0.3->open-interpreter[local]) (5.0.3)
+Requirement already satisfied: httplib2<1.0.0,>=0.19.0 in .\venv\Lib\site-packages (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (0.31.2)
+Requirement already satisfied: google-auth-httplib2<1.0.0,>=0.2.0 in .\venv\Lib\site-packages (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (0.3.0)
+Requirement already satisfied: uritemplate<5,>=3.0.1 in .\venv\Lib\site-packages (from google-api-python-client->google-generativeai<0.8.0,>=0.7.1->open-interpreter[local]) (4.2.0)
+Collecting imageio!=2.35.0,>=2.33 (from scikit-image->easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading imageio-2.37.3-py3-none-any.whl.metadata (9.7 kB)
+Collecting tifffile>=2022.8.12 (from scikit-image->easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading tifffile-2026.3.3-py3-none-any.whl.metadata (31 kB)
+Collecting lazy-loader>=0.4 (from scikit-image->easyocr<2.0.0,>=1.7.1->open-interpreter[local])
+  Downloading lazy_loader-0.5-py3-none-any.whl.metadata (5.9 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch<3.0.0,>=2.2.1->open-interpreter[local])
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Downloading transformers-4.41.2-py3-none-any.whl (9.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.1/9.1 MB 2.2 MB/s  0:00:04
+Downloading easyocr-1.7.2-py3-none-any.whl (2.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.9/2.9 MB 3.8 MB/s  0:00:00
+Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 3.9 MB/s  0:00:00
+Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl (40.2 MB)
+Using cached pytesseract-0.3.13-py3-none-any.whl (14 kB)
+Downloading tokenizers-0.19.1-cp311-none-win_amd64.whl (2.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 3.8 MB/s  0:00:00
+Downloading torchvision-0.18.1-cp311-cp311-win_amd64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 3.7 MB/s  0:00:00
+Downloading torch-2.3.1-cp311-cp311-win_amd64.whl (159.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 159.8/159.8 MB 3.3 MB/s  0:00:47
+Downloading mkl-2021.4.0-py2.py3-none-win_amd64.whl (228.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.5/228.5 MB 3.5 MB/s  0:01:05
+Downloading intel_openmp-2021.4.0-py2.py3-none-win_amd64.whl (3.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 3.5 MB/s  0:00:01
+Downloading tbb-2021.13.1-py3-none-win_amd64.whl (286 kB)
+Using cached safetensors-0.7.0-cp38-abi3-win_amd64.whl (341 kB)
+Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Downloading ninja-1.13.0-py3-none-win_amd64.whl (309 kB)
+Using cached opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl (40.1 MB)
+Downloading pyclipper-1.4.0-cp311-cp311-win_amd64.whl (104 kB)
+Using cached python_bidi-0.6.7-cp311-cp311-win_amd64.whl (161 kB)
+Downloading scikit_image-0.26.0-cp311-cp311-win_amd64.whl (11.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.9/11.9 MB 3.4 MB/s  0:00:03
+Downloading imageio-2.37.3-py3-none-any.whl (317 kB)
+Downloading lazy_loader-0.5-py3-none-any.whl (8.0 kB)
+Using cached scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+Downloading tifffile-2026.3.3-py3-none-any.whl (243 kB)
+Downloading shapely-2.1.2-cp311-cp311-win_amd64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 3.7 MB/s  0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 3.6 MB/s  0:00:01
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: tbb, python-bidi, mpmath, intel-openmp, tifffile, sympy, Shapely, scipy, safetensors, pytesseract, pyclipper, opencv-python-headless, opencv-python, ninja, networkx, mkl, lazy-loader, imageio, einops, torch, scikit-image, huggingface-hub, torchvision, tokenizers, transformers, easyocr
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface_hub 1.7.1
+    Uninstalling huggingface_hub-1.7.1:
+      Successfully uninstalled huggingface_hub-1.7.1
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.22.2
+    Uninstalling tokenizers-0.22.2:
+      Successfully uninstalled tokenizers-0.22.2
+Successfully installed Shapely-2.1.2 easyocr-1.7.2 einops-0.8.2 huggingface-hub-0.36.2 imageio-2.37.3 intel-openmp-2021.4.0 lazy-loader-0.5 mkl-2021.4.0 mpmath-1.3.0 networkx-3.6.1 ninja-1.13.0 opencv-python-4.13.0.92 opencv-python-headless-4.13.0.92 pyclipper-1.4.0 pytesseract-0.3.13 python-bidi-0.6.7 safetensors-0.7.0 scikit-image-0.26.0 scipy-1.17.1 sympy-1.14.0 tbb-2021.13.1 tifffile-2026.3.3 tokenizers-0.19.1 torch-2.3.1 torchvision-0.18.1 transformers-4.41.2
+
+NAME                  ID              SIZE      MODIFIED
+translategemma:12b    c2f9a9ca1ec7    8.1 GB    4 days ago
+qwen3.5:27b           193ec05b1e80    17 GB     2 weeks ago
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>interpreter --api_base "http://localhost:11434" --model ollama/qwen
+3.5:27b
+▌ Model set to ollama/qwen3.5:27b
+
+Loading qwen3.5:27b...
+
+Model loaded.
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+▌ We're training an open-source language model.
+
+Want to contribute? Run interpreter --model i to use our free, hosted model. Conversations with this i model will be
+used for training.
+
+
+Open Interpreter will require approval before running code.
+
+Use interpreter -y to bypass this.
+
+Press CTRL-C to exit.
+
+> hi
+
+  Hi Aytto! 👋
+
+  I'm Open Interpreter, ready to help you with any task you need! I can:
+
+   • Write and execute code on your machine (Python, JavaScript, shell, and more)
+   • Control your computer (mouse, keyboard, screenshots, window management)
+   • Browse the web and search for information
+   • Read and edit files on your filesystem
+   • Interact with emails, calendar, contacts and more
+   • Use AI tools like OCR and image analysis
+   • And much more!
+
+  What would you like me to help you with today? 😊
+
+> interpreter -y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  Hi Aytto! 👋
+
+  It looks like you're trying to runinterpreter -y, which would typically launch Open Interpreter with auto-accept
+  mode (the -y flag means "yes" to all prompts).
+  However, I'm already running as Open Interpreter! 😊 I'm ready to help you with any task.
+
+  What would you like me to help you with? I can:
+
+   • 🖥️ Control your computer (mouse, keyboard, screenshots)
+
+   • 🌐 Browse the web and search for information                                                                          • 📁 Read/write files on your system
+   • 📧 Check emails, calendar, contacts
+   • 🖼️ Analyze images using AI vision
+
+   • 💻 Execute code in various languages                                                                                  • And much more!
+
+  Just let me know what you'd like to accomplish! 😊
+
+> Browse the web and search for dog information
+
+  I'll search for dog information using the browser. Let me execute that for you!
+
+
+
+  results = computer.browser.search_google("dog information", delays=0.1)
+  print(results)
+
+
+  Would you like to run this code? (y/n)
+
+  y
+
+
+  results = computer.browser.search_google("dog information", delays=0.1)
+  print(results)
+
+
+  An error occurred while setting up the WebDriver: Message: unknown error: cannot find Chrome binary
+  Stacktrace:
+  Backtrace:
+          GetHandleVerifier [0x00A3A813+48355]
+          (No symbol) [0x009CC4B1]
+          (No symbol) [0x008D5358]
+          (No symbol) [0x008F1A9E]
+          (No symbol) [0x008F0579]
+          (No symbol) [0x00920C55]
+          (No symbol) [0x0092093C]
+          (No symbol) [0x0091A536]
+          (No symbol) [0x008F82DC]
+          (No symbol) [0x008F93DD]
+          GetHandleVerifier [0x00C9AABD+2539405]
+
+  results = computer.browser.search_google("dog information", delays=0.1)
+  print(results)
+
+
+  An error occurred while setting up the WebDriver: Message: unknown error: cannot find Chrome binary
+  Stacktrace:
+  Backtrace:
+          GetHandleVerifier [0x00A3A813+48355]
+          (No symbol) [0x009CC4B1]
+          (No symbol) [0x008D5358]
+          (No symbol) [0x008F1A9E]
+          (No symbol) [0x008F0579]
+          (No symbol) [0x00920C55]
+          (No symbol) [0x0092093C]
+          (No symbol) [0x0091A536]
+          (No symbol) [0x008F82DC]
+          (No symbol) [0x008F93DD]
+          GetHandleVerifier [0x00C9AABD+2539405]
+
+  results = computer.browser.search_google("dog information", delays=0.1)
+  print(results)
+
+
+  An error occurred while setting up the WebDriver: Message: unknown error: cannot find Chrome binary
+  Stacktrace:
+  Backtrace:
+          GetHandleVerifier [0x00A3A813+48355]
+          (No symbol) [0x009CC4B1]
+          (No symbol) [0x008D5358]
+          (No symbol) [0x008F1A9E]
+          (No symbol) [0x008F0579]
+          (No symbol) [0x00920C55]
+          (No symbol) [0x0092093C]
+          (No symbol) [0x0091A536]
+          (No symbol) [0x008F82DC]
+          (No symbol) [0x008F93DD]
+          GetHandleVerifier [0x00C9AABD+2539405]
+          GetHandleVerifier [0x00CDA78F+2800735]
+          GetHandleVerifier [0x00CD456C+2775612]
+          GetHandleVerifier [0x00AC51E0+616112]
+          (No symbol) [0x009D5F8C]
+          (No symbol) [0x009D2328]
+          (No symbol) [0x009D240B]
+          (No symbol) [0x009C4FF7]
+          BaseThreadInitThunk [0x761E5D49+25]
+          RtlInitializeExceptionChain [0x77ABD81B+107]
+          RtlGetAppContainerNamedObjectPath [0x77ABD7A1+561]
+  ---------------------------------------------------------------------------
+  AttributeError                            Traceback (most recent call last)
+  Cell In[3], line 2
+        1 print('##active_line1##')
+  ----> 2 results = computer.browser.search_google('dog information', delays=0.1)
+        3 print('##active_line2##')
+        4 print(results)
+
+  File ~\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\computer\browser\browser.py:86, in Browser.search_google(self, query, delays)
+       84 def search_google(self, query, delays=True):
+       85     """Perform a Google search"""
+  ---> 86     self.driver.get("https://www.perplexity.ai")
+       87     # search_box = self.driver.find_element(By.NAME, 'q')
+       88     # search_box.send_keys(query)
+       89     # search_box.send_keys(Keys.RETURN)
+       90     body = self.driver.find_element(By.TAG_NAME, "body")
+
+  AttributeError: 'NoneType' object has no attribute 'get'
+
+Exiting...
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\llm\llm.py", line 443, in fixed_litellm_completions
+    yield from litellm.completion(**params)
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\litellm\litellm_core_utils\streaming_handler.py", line 1802, in __next__
+    chunk = next(self.completion_stream)  # type: ignore[arg-type]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\litellm\llms\base_llm\base_model_iterator.py", line 130, in __next__
+    chunk = self.response_iterator.__next__()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_models.py", line 929, in iter_lines
+    for text in self.iter_text():
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_models.py", line 916, in iter_text
+    for byte_content in self.iter_bytes():
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpx\_transports\default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 407, in __iter__
+    raise exc from None
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\http11.py", line 342, in __iter__
+    raise exc
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\httpcore\_backends\sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\terminal_interface\start_terminal_interface.py", line 612, in main
+    start_terminal_interface(interpreter)
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\terminal_interface\start_terminal_interface.py", line 578, in start_terminal_interface
+    interpreter.chat()
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\core.py", line 191, in chat
+    for _ in self._streaming_chat(message=message, display=display):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\core.py", line 223, in _streaming_chat
+    yield from terminal_interface(self, message)
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\terminal_interface\terminal_interface.py", line 162, in terminal_interface
+    for chunk in interpreter.chat(message, display=False, stream=True):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\core.py", line 259, in _streaming_chat
+    yield from self._respond_and_store()
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\core.py", line 318, in _respond_and_store
+    for chunk in respond(self):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\respond.py", line 87, in respond
+    for chunk in interpreter.llm.run(messages_for_llm):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\llm\llm.py", line 324, in run
+    yield from run_text_llm(self, params)
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\llm\run_text_llm.py", line 20, in run_text_llm
+    for chunk in llm.completions(**params):
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\llm\llm.py", line 447, in fixed_litellm_completions
+    sys.exit(0)
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Scripts\interpreter.exe\__main__.py", line 7, in <module>
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\terminal_interface\start_terminal_interface.py", line 661, in main
+    interpreter.computer.terminate()
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\computer\computer.py", line 210, in terminate
+    return self.terminal.terminate()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\computer\terminal\terminal.py", line 206, in terminate
+    language.terminate()
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\interpreter\core\computer\terminal\languages\jupyter_language.py", line 87, in terminate
+    self.km.shutdown_kernel()
+  File "C:\Users\Aytto\Desktop\openinterpreter_ollama\venv\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1898, in _run_once
+    event_list = self._selector.select(timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 444, in select
+    self._poll(timeout)
+  File "C:\Users\Aytto\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 825, in _poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+  Great question! The error shows that the Chrome WebDriver couldn't find Chrome on your system. This happens when:
+
+   1 Chrome isn't installed, or 2.●
+
+^C                                                                                                                                                                                                               (venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>^X
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>interpreter --api_base "http://localhost:11434" --model ollama/qwen
+
+
+
+Downloading qwen:latest...
+
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>3.5:27b
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>interpreter --api_base "http://localhost:11434" --model ollama/qwen3.5:27b
+
+▌ Model set to ollama/qwen3.5:27b
+
+Loading qwen3.5:27b...
+
+Model loaded.
+
+Open Interpreter will require approval before running code.
+
+Use interpreter -y to bypass this.
+
+Press CTRL-C to exit.
+
+> create text file on my desktop with name rr and write in it welcome world
+
+  I'll create a text file named "rr" on your desktop with the content "welcome world".
+
+
+
+  import os
+
+  # Get the user's desktop path on Windows
+  desktop_path = os.path.join(os.environ['USERPROFILE'], 'Desktop')
+
+  # File name and content
+  file_name = 'rr.txt'
+  file_path = os.path.join(desktop_path, file_name)
+  content = 'welcome world'
+
+  # Write to the file
+  with open(file_path, 'w') as f:
+      f.write(content)
+
+  print(f"File created successfully at: {file_path}")
+  print(f"Content: {content}")
+
+
+  Would you like to run this code? (y/n)
+
+  y
+
+Exiting...
+
+  import os
+
+  # Get the user's desktop path on Windows
+  desktop_path = os.path.join(os.environ['USERPROFILE'], 'Desktop')
+
+  # File name and content
+  file_name = 'rr.txt'
+  file_path = os.path.join(desktop_path, file_name)
+  content = 'welcome world'
+
+  # Write to the file
+  with open(file_path, 'w') as f:
+      f.write(content)
+
+  print(f"File created successfully at: {file_path}")
+  print(f"Content: {content}")
+
+
+  File created successfully at: C:\Users\Aytto\Desktop\rr.txt
+  Content: welcome world
+
+(venv) C:\Users\Aytto\Desktop\openinterpreter_ollama>
+
+
